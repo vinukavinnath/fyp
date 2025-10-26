@@ -151,10 +151,10 @@ Create tables and graphs:
 
 | Model                     | Accuracy | F1   | Notes          |
 | ------------------------- | -------- | ---- | -------------- |
-| Logistic Regression       | 85%      | 0.83 | Baseline       |
-| SVM                       | 88%      | 0.86 | Performs well  |
-| Random Forest             | 90%      | 0.88 | Best classical |
-| CNN (ResNet50 fine-tuned) | 93%      | 0.91 | Best overall   |
+| Logistic Regression       |     seline       |
+| SVM                       |     
+| Random Forest             |     
+| CNN (ResNet50 fine-tuned) |     
 
 Visualizations:
 

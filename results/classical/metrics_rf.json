@@ -1,0 +1,120 @@
+{
+  "model": "rf",
+  "feature_cols": [
+    "area",
+    "perimeter",
+    "major_axis",
+    "minor_axis",
+    "aspect_ratio",
+    "shape_index",
+    "roundness",
+    "eccentricity",
+    "circularity",
+    "hu_1",
+    "hu_2",
+    "hu_3",
+    "hu_4",
+    "glcm_contrast",
+    "glcm_homogeneity",
+    "glcm_energy",
+    "glcm_correlation",
+    "edge_density"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "Accuracy": 0.36,
+      "Precision": 0.358974358974359,
+      "Recall": 0.358974358974359,
+      "MacroF1": 0.358974358974359,
+      "ROC_AUC": 0.3237179487179487,
+      "Brier": 0.31365175,
+      "confusion_matrix": [
+        [
+          4,
+          8
+        ],
+        [
+          8,
+          5
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "Accuracy": 0.375,
+      "Precision": 0.34375,
+      "Recall": 0.3601398601398601,
+      "MacroF1": 0.34664246823956446,
+      "ROC_AUC": 0.23076923076923078,
+      "Brier": 0.3521328125,
+      "confusion_matrix": [
+        [
+          2,
+          9
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "Accuracy": 0.4583333333333333,
+      "Precision": 0.45,
+      "Recall": 0.45104895104895104,
+      "MacroF1": 0.4497354497354497,
+      "ROC_AUC": 0.4195804195804196,
+      "Brier": 0.29187890625,
+      "confusion_matrix": [
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "fold": 4,
+      "Accuracy": 0.5833333333333334,
+      "Precision": 0.59375,
+      "Recall": 0.5833333333333334,
+      "MacroF1": 0.5714285714285714,
+      "ROC_AUC": 0.42013888888888895,
+      "Brier": 0.2843515625,
+      "confusion_matrix": [
+        [
+          5,
+          7
+        ],
+        [
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "fold": 5,
+      "Accuracy": 0.4166666666666667,
+      "Precision": 0.38888888888888884,
+      "Recall": 0.41666666666666663,
+      "MacroF1": 0.37777777777777777,
+      "ROC_AUC": 0.25,
+      "Brier": 0.33507005208333335,
+      "confusion_matrix": [
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    }
+  ]
+}
